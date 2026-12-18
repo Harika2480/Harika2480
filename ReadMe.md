@@ -1,5 +1,10 @@
 # 💫 About Me:
-Hi there I AM HARIKA👋<br>AI/ML Enthusiast | CS Engineering Student Third-year CSE student at SRMIST with a focus on Artificial Intelligence , Machine Learning and Web Devlopment . Passionate about building intelligent systems and enhancing personalized experiences through collaborative filtering and data-driven solutions.
+Hi, I'm Harika!
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at SRMIST.
+- 💻 Interested in Python, Java, Machine Learning and Web Development.
+- 🤖 Exploring AI/ML technologies and real-world applications.
+- 🚀 Currently learning software development practices through Capgemini Exceller EDGE training.
+- 🌱 Always eager to learn new technologies and build projects.
 
 
 # 💻 Tech Stack:
